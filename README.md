@@ -15,6 +15,14 @@ Part of a collection of independent quantitative finance research tools that can
 - Nelson–Siegel curve fit
 - Official Treasury par-yield sample study
 
+## Experiment snapshot
+
+![U.S. Treasury par curves · December 2024](results/figure.png)
+
+Official Treasury rate observations for December 2 and December 31 are plotted with descriptive fitted curves (dashed). These are par yields, not zero-coupon yields or transaction prices.
+
+Rebuild the visualization with `python -m pip install -r requirements-plot.txt` followed by `python plot_results.py`.
+
 ## Run locally
 
 ```bash
