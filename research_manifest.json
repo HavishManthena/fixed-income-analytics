@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "fixed-income-analytics",
+  "module": "bonds",
+  "version": "0.1.0",
+  "purpose": "Price fixed-coupon bonds, quantify yield sensitivity, and fit transparent interest-rate curves.",
+  "capabilities": [
+    "Coupon cash flows, price and yield-to-maturity",
+    "Macaulay/modified duration, convexity and DV01",
+    "Continuously compounded spot-discount valuation",
+    "Annual par yield bootstrap",
+    "Nelson\u2013Siegel curve fit",
+    "Official Treasury par-yield sample study"
+  ],
+  "demo": "python demo.py",
+  "test": "python -m unittest discover -s tests -v",
+  "research": "docs/RESEARCH.md",
+  "input_schema": null,
+  "data_status": "official Treasury sample plus synthetic contract examples",
+  "live_execution": false,
+  "known_limitations": "See docs/RESEARCH.md"
+}

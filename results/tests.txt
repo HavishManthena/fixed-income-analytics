@@ -1,0 +1,13 @@
+unittest.case.FunctionTestCase (test_bootstrap_reprices) ... ok
+unittest.case.FunctionTestCase (test_curve_fit) ... ok
+unittest.case.FunctionTestCase (test_duration) ... ok
+unittest.case.FunctionTestCase (test_invalid) ... ok
+unittest.case.FunctionTestCase (test_par) ... ok
+unittest.case.FunctionTestCase (test_treasury_study) ... ok
+unittest.case.FunctionTestCase (test_ytm) ... ok
+unittest.case.FunctionTestCase (test_zero_coupon) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.050s
+
+OK
